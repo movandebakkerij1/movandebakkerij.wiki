@@ -1,2 +1,1 @@
-[Cisco4-Wiki-v1.6.2.pdf](https://github.com/movandebakkerij1/movandebakkerij/files/13321698/Cisco4-Wiki-v1.6.2.pdf)
-https://github.com/GlennBakkah/Packet_Tracer2023/blob/https://github.com/GlennBakkah/Packet_Tracer2023/blob/main/Korte%20handleiding%20discovery%20b1-k2-w.txtmain/Handige_commando.txt
+[Cisco4-Wiki-v1.6.2.pdf](https://github.com/movandebakkerij1/movandebakkerij/files/13321764/Cisco4-Wiki-v1.6.2.pdf)
